@@ -39,7 +39,7 @@ Run `cadet pull --init` in the projects root directory (same directory as `.proj
 ## Usage
 
 ```
-cadet pull [--init] [--force] [-f] [--exclude=EXAMPLE/FILE/PATH]`
+$ cadet pull [--init] [--force] [-f] [--exclude=EXAMPLE/FILE/PATH]`
 ```
 
 
