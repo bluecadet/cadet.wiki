@@ -1,5 +1,3 @@
-# `cadet pull`
-
 Import a Pantheon project database and files from into a local MAMP instance.
 
 
