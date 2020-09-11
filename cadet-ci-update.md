@@ -42,3 +42,7 @@ $ cadet ci-update -t=true`
 
 `[-V, --version]`
 - Show version number
+
+```
+$ cadet ci-update -V`
+```
