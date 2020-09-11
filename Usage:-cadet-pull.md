@@ -3,7 +3,7 @@
 Import a Pantheon project database and files from into a local MAMP instance.
 
 
-## Installation
+## Initial Installation
 
 ### [Install MAMP](https://www.mamp.info/en/downloads/)
 
@@ -33,6 +33,11 @@ $ terminus auth:login --machine-token=[MACHINE_TOKEN_VALUE]
 Additionally, [generate and/or add an SSH key](https://pantheon.io/docs/ssh-keys/). This will allow you to easily pull files from a site.
 
 
+## New Project Installation
+
+Run `cadet pull --init` in the projects root directory (same directory as `.projectconfig.js`). This will ask a series of questions and complete configuration.
+
+
 ## Usage
 
 
@@ -43,7 +48,6 @@ Additionally, [generate and/or add an SSH key](https://pantheon.io/docs/ssh-keys
 `cadet pull --init`
 
 - The init flag initializes configuration setup. Run this when starting a new project.
-- Run `cadet pull --init` in the projects root directory (same directory as `.projectconfig.js`). This will ask a series of questions and complete configuration.
 - Data is written to `.cadet/local-db.json` and `.cadet/panthCreds.json` if you need to update in the future.
 
 `cadet pull`
