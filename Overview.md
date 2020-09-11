@@ -1,3 +1,3 @@
 Welcome to the cadet wiki!
 
-[cadet pull](Usage: cadet pull)
+[cadet pull](https://github.com/bluecadet/cadet/wiki/Usage:-cadet-pull)
