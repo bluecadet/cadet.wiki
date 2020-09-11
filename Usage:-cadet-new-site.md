@@ -2,7 +2,11 @@ Sets up default configuration and creates CMS relevant files for a new site.
 
 ## Usage
 
-Run `new-site` if:
+```
+$ cadet new-site`
+```
+
+Run `cadet new-site` if:
 - You are setting up a new project
 - You are joining a project that is already using cadet.
 
