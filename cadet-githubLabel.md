@@ -6,6 +6,8 @@ Add/Update labels in a repo. Note - you need to specify a repo using the `-r` or
 $ cadet githubLabel [-r, --repo] [-p, --label-packages] [-l, --labels]
 ```
 
+
+
 `cadet githubLabel [-r, --repo]`
 
 - Which github repo. 
@@ -24,6 +26,7 @@ $ cadet githubLabel -r=bluecadet/cadet
 ```
 $ cadet githubLabel -r=bluecadet/cadet -p=defaults
 ```
+
 
 
 `cadet githubLabel [-l, --labels]`
