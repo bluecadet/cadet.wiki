@@ -37,8 +37,10 @@ Additionally, [generate and/or add an SSH key](https://pantheon.io/docs/ssh-keys
 
 `cadet pull [--init] [--force] [-f] [--exclude=EXAMPLE/FILE/PATH]`
 
+***
 
-### `cadet pull --init`
+
+**`cadet pull --init`**
 
 The init flag initializes configuration setup. Run this when starting a new project.
 
@@ -46,7 +48,7 @@ Run `cadet pull --init` in the projects root directory (same directory as `.proj
 
 Data is written to `.cadet/local-db.json` and `.cadet/panthCreds.json` if you need to update in the future.
 
-### `cadet pull`
+**`cadet pull`**
 
 After running this command, you will be given a series of prompts: 
 - Select the Pantheon environment you wish to pull from (use up down arrows, enter to select)
@@ -55,12 +57,12 @@ After running this command, you will be given a series of prompts:
 - Enter `Y` or `N` if you wish to pull files
 
 
-### `cadet pull --force` or `cadet pull -f`
+**`cadet pull --force` or `cadet pull -f`**
 
 The `--force` or `-f` flags will force a new database backup to be created and then downloaded, overriding the time based check from `bac_exp` in `.cadet/local-db.json`
 
 
-### `cadet pull --exclude=EXAMPLE/FILE/PATH`
+**`cadet pull --exclude=EXAMPLE/FILE/PATH`**
 
 You can pass directories or other rsync `exclude` parameters with the `--exclude=` argument. Separate excludes with a comma:
 
